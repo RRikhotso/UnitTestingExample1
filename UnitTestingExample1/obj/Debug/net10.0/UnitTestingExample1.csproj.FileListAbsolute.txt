@@ -1,0 +1,14 @@
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\bin\Debug\net10.0\UnitTestingExample1.exe
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\bin\Debug\net10.0\UnitTestingExample1.deps.json
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\bin\Debug\net10.0\UnitTestingExample1.runtimeconfig.json
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\bin\Debug\net10.0\UnitTestingExample1.dll
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\bin\Debug\net10.0\UnitTestingExample1.pdb
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.AssemblyInfoInputs.cache
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.AssemblyInfo.cs
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.csproj.CoreCompileInputs.cache
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.dll
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\refint\UnitTestingExample1.dll
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.pdb
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\UnitTestingExample1.genruntimeconfig.cache
+C:\Users\rrikhotso\source\repos\UnitTestingExample1\UnitTestingExample1\obj\Debug\net10.0\ref\UnitTestingExample1.dll
